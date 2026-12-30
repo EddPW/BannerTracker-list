@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "updated": "2026-12-30",
+  "games": [
+    { "name": "Genshin Impact", "color": "#4CC3B0", "currency": "Primogems", "cost": 160, "pity": 90, "rank": "★★★★★" },
+    { "name": "Honkai: Star Rail", "color": "#9A84F5", "currency": "Stellar Jade", "cost": 160, "pity": 90, "rank": "★★★★★" },
+    { "name": "Zenless Zone Zero", "color": "#F0B429", "currency": "Polychrome", "cost": 160, "pity": 90, "rank": "S-Rank" },
+    { "name": "Wuthering Waves", "color": "#5AA7EE", "currency": "Astrite", "cost": 160, "pity": 80, "rank": "★★★★★" },
+    { "name": "Girls' Frontline 2", "color": "#E57856", "currency": "Collapse Pieces", "cost": 150, "pity": 80, "rank": "Elite",
+      "note": "The 160-pull worst case comes from a player report, and sources disagree on whether pity carries over to the next banner. Check the banner details in game." }
+  ],
+  "banners": [
+    { "id": "gi73a", "game": "Genshin Impact", "names": ["Anastasya", "Danica"], "title": "7.3 phase 1", "start": "2026-12-16T03:00Z", "end": "2027-01-05T17:59" },
+    { "id": "gi73b", "game": "Genshin Impact", "names": ["Varka", "Nicole"], "title": "7.3 phase 2", "start": "2027-01-05T18:00", "end": "2027-01-26T14:59" },
+
+    { "id": "sr48a", "game": "Honkai: Star Rail", "names": ["Robin • Summeretto"], "title": "4.8 phase 1", "start": "2026-12-23T03:00Z", "startDayOnly": true, "end": "2027-01-13T11:59", "endDayOnly": true },
+    { "id": "sr48c", "game": "Honkai: Star Rail", "names": ["Ellen", "Astra Yao"], "title": "4.8 ZZZ collab", "start": "2026-12-23T03:00Z", "startDayOnly": true, "end": "2027-01-31T19:59Z", "endDayOnly": true, "note": "Sources give end dates from Jan 31 to Feb 3" },
+    { "id": "sr48b", "game": "Honkai: Star Rail", "names": ["Aventurine • Waveflair"], "title": "4.8 phase 2", "start": "2027-01-13T12:00", "startDayOnly": true, "end": "2027-01-31T19:59Z", "endDayOnly": true, "note": "Sources give end dates of Feb 1 or Feb 2" },
+
+    { "id": "zz34a", "game": "Zenless Zone Zero", "names": ["Sunbringer", "Robin"], "title": "3.4 phase 1", "start": "2026-12-02T03:00Z", "startDayOnly": true, "end": "2027-01-12T14:59" },
+    { "id": "zz34b", "game": "Zenless Zone Zero", "names": ["Kafka"], "title": "3.4 phase 2", "start": "2027-01-01T12:00", "startDayOnly": true, "end": "2027-01-21T14:59", "endDayOnly": true, "note": "One source ends this on Jan 12" },
+    { "id": "zz34c", "game": "Zenless Zone Zero", "names": ["Alice Thymefield"], "title": "3.4 phase 2 rerun", "start": "2027-01-01T12:00", "startDayOnly": true, "end": "2027-01-12T14:59", "endDayOnly": true, "note": "Sources disagree on this rerun" },
+
+    { "id": "ww40a", "game": "Wuthering Waves", "names": ["Anna", "Aemeath", "Mornye"], "title": "4.0 phase 1", "start": "2026-12-22T03:00Z", "end": "2027-01-14T09:59" },
+    { "id": "ww40c", "game": "Wuthering Waves", "names": ["Lucy", "Rebecca"], "title": "4.0 Cyberpunk collab", "start": "2026-12-22T03:00Z", "end": "2027-02-01T11:59" },
+    { "id": "ww40b", "game": "Wuthering Waves", "names": ["Lucielle", "Qingxiao", "Denia"], "title": "4.0 phase 2", "start": "2027-01-14T10:00", "end": "2027-02-01T11:59", "note": "Only Lucielle is confirmed by more than one source" },
+
+    { "id": "gf1210a", "game": "Girls' Frontline 2", "names": ["Asteria"], "title": "With Sharkry, Nagant", "start": "2026-12-10T12:00Z", "startDayOnly": true, "end": "2026-12-30T22:59Z" },
+    { "id": "gf1210b", "game": "Girls' Frontline 2", "names": ["Lainie", "Soppo"], "title": "Reruns", "start": "2026-12-10T12:00Z", "startDayOnly": true, "end": "2026-12-30T22:59Z", "note": "From one source" },
+    { "id": "gf1231", "game": "Girls' Frontline 2", "names": ["Cecilia", "Mityl", "Centaureissi"], "title": "Next banner", "start": "2026-12-31T12:00Z", "startDayOnly": true, "end": "2027-01-20T12:00Z", "endDayOnly": true, "note": "From one source" }
+  ],
+
+  "art": [
+    {"game": "Genshin Impact", "name": "Anastasya", "url": "https://raw.githubusercontent.com/MadeBaruna/paimon-moe/main/static/images/characters/full/anastasya.png", "x": 0.49, "y": 0.15, "view": 0.85},
+    {"game": "Genshin Impact", "name": "Danica", "url": "https://raw.githubusercontent.com/MadeBaruna/paimon-moe/main/static/images/characters/full/danica.png", "x": 0.68, "y": 0.17, "view": 0.85},
+    {"game": "Genshin Impact", "name": "Varka", "url": "https://raw.githubusercontent.com/MadeBaruna/paimon-moe/main/static/images/characters/full/varka.png", "x": 0.53, "y": 0.17, "view": 0.9},
+    {"game": "Genshin Impact", "name": "Nicole", "url": "https://raw.githubusercontent.com/MadeBaruna/paimon-moe/main/static/images/characters/full/nicole.png", "x": 0.52, "y": 0.29, "view": 0.8},
+    {"game": "Wuthering Waves", "name": "Anna", "url": "https://static.wikia.nocookie.net/wutheringwaves/images/1/1f/Anna_Splash_Art.png/revision/latest?format=original", "x": 0.49, "y": 0.23, "view": 0.75},
+    {"game": "Wuthering Waves", "name": "Aemeath", "url": "https://static.wikia.nocookie.net/wutheringwaves/images/e/e4/Aemeath_Splash_Art.png/revision/latest?format=original", "x": 0.52, "y": 0.41, "view": 0.55},
+    {"game": "Wuthering Waves", "name": "Mornye", "url": "https://static.wikia.nocookie.net/wutheringwaves/images/5/5b/Mornye_Splash_Art.png/revision/latest?format=original", "x": 0.49, "y": 0.35, "view": 0.7},
+    {"game": "Wuthering Waves", "name": "Lucy", "url": "https://static.wikia.nocookie.net/wutheringwaves/images/7/71/Lucy_Splash_Art.png/revision/latest?format=original", "x": 0.55, "y": 0.45, "view": 0.6},
+    {"game": "Wuthering Waves", "name": "Rebecca", "url": "https://static.wikia.nocookie.net/wutheringwaves/images/3/36/Rebecca_Splash_Art.png/revision/latest?format=original", "x": 0.51, "y": 0.56, "view": 0.6},
+    {"game": "Wuthering Waves", "name": "Lucielle", "url": "https://static.wikia.nocookie.net/wutheringwaves/images/a/a3/Lucielle_Splash_Art.png/revision/latest?format=original", "x": 0.6, "y": 0.43, "view": 0.8},
+    {"game": "Wuthering Waves", "name": "Qingxiao", "url": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c8/Qingxiao_Splash_Art.png/revision/latest?format=original", "x": 0.49, "y": 0.38, "view": 0.5},
+    {"game": "Wuthering Waves", "name": "Denia", "url": "https://static.wikia.nocookie.net/wutheringwaves/images/4/40/Denia_Splash_Art.png/revision/latest?format=original", "x": 0.49, "y": 0.29, "view": 0.5},
+    {"game": "Zenless Zone Zero", "name": "Sunbringer", "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/e/eb/Agent_Sunbringer_Portrait.png/revision/latest?format=original", "x": 0.52, "y": 0.17, "view": 0.6},
+    {"game": "Zenless Zone Zero", "name": "Robin", "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/25/Agent_Robin_Portrait.png/revision/latest?format=original", "x": 0.54, "y": 0.14, "view": 0.5},
+    {"game": "Zenless Zone Zero", "name": "Kafka", "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1c/Agent_Kafka_Portrait.png/revision/latest?format=original", "x": 0.51, "y": 0.14, "view": 0.5},
+    {"game": "Zenless Zone Zero", "name": "Alice Thymefield", "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/2d/Agent_Alice_Thymefield_Portrait.png/revision/latest?format=original", "x": 0.46, "y": 0.11, "view": 0.5},
+    {"game": "Honkai: Star Rail", "name": "Robin • Summeretto", "url": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/c4/Character_Robin_%E2%80%A2_Summeretto_Splash_Art.png/revision/latest?format=original", "x": 0.49, "y": 0.37, "view": 0.6},
+    {"game": "Honkai: Star Rail", "name": "Ellen", "url": "https://static.wikia.nocookie.net/houkai-star-rail/images/8/8a/Character_Ellen_Splash_Art.png/revision/latest?format=original", "x": 0.5, "y": 0.38, "view": 0.6},
+    {"game": "Honkai: Star Rail", "name": "Astra Yao", "url": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/26/Character_Astra_Yao_Splash_Art.png/revision/latest?format=original", "x": 0.54, "y": 0.14, "view": 0.6},
+    {"game": "Honkai: Star Rail", "name": "Aventurine • Waveflair", "url": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/2b/Character_Aventurine_%E2%80%A2_Waveflair_Splash_Art.png/revision/latest?format=original", "x": 0.44, "y": 0.29, "view": 0.6},
+    {"game": "Girls' Frontline 2", "name": "Asteria", "url": "https://gf2-us-cdn.sunborngame.com/prod/website/official_zf/pc/image/roles-img-Asteria_425203414b.png", "x": 0.47, "y": 0.25, "view": 0.85},
+    {"game": "Girls' Frontline 2", "name": "Mityl", "url": "https://gf2-us-cdn.sunborngame.com/prod/website/official_zf/pc/image/roles-img-Mityl_cdadc614b7.png", "x": 0.485, "y": 0.3, "view": 0.85},
+    {"game": "Girls' Frontline 2", "name": "Centaureissi", "url": "https://gf2-us-cdn.sunborngame.com/prod/website/official_zf/pc/image/ilus-CENTAUREISSI_4922c6ec38.png", "x": 0.57, "y": 0.22, "view": 0.6},
+    {"game": "Girls' Frontline 2", "name": "Lainie", "url": "https://raw.githubusercontent.com/xudako/gf2e-db/main/public/dolls/Avatar_Whole_LeneSSR.png", "x": 0.515, "y": 0.175, "view": 0.48},
+    {"game": "Girls' Frontline 2", "name": "Soppo", "url": "https://raw.githubusercontent.com/xudako/gf2e-db/main/public/dolls/Avatar_Whole_SoppoSSR.png", "x": 0.53, "y": 0.175, "view": 0.48},
+    {"game": "Girls' Frontline 2", "name": "Cecilia", "url": "https://raw.githubusercontent.com/xudako/gf2e-db/main/public/dolls/Avatar_Bust_CeciliaSSR.png", "x": 0.5, "y": 0.43, "view": 1}
+  ]
+}
