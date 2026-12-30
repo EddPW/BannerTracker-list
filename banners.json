@@ -13,17 +13,17 @@
     { "id": "gi73a", "game": "Genshin Impact", "names": ["Anastasya", "Danica"], "title": "7.3 phase 1", "start": "2026-12-16T03:00Z", "end": "2027-01-05T17:59" },
     { "id": "gi73b", "game": "Genshin Impact", "names": ["Varka", "Nicole"], "title": "7.3 phase 2", "start": "2027-01-05T18:00", "end": "2027-01-26T14:59" },
 
-    { "id": "sr48a", "game": "Honkai: Star Rail", "names": ["Robin • Summeretto"], "title": "4.8 phase 1", "start": "2026-12-23T03:00Z", "startDayOnly": true, "end": "2027-01-13T11:59", "endDayOnly": true },
-    { "id": "sr48c", "game": "Honkai: Star Rail", "names": ["Ellen", "Astra Yao"], "title": "4.8 ZZZ collab", "start": "2026-12-23T03:00Z", "startDayOnly": true, "end": "2027-01-31T19:59Z", "endDayOnly": true, "note": "Sources give end dates from Jan 31 to Feb 3" },
-    { "id": "sr48b", "game": "Honkai: Star Rail", "names": ["Aventurine • Waveflair"], "title": "4.8 phase 2", "start": "2027-01-13T12:00", "startDayOnly": true, "end": "2027-01-31T19:59Z", "endDayOnly": true, "note": "Sources give end dates of Feb 1 or Feb 2" },
+    { "id": "sr48a", "game": "Honkai: Star Rail", "names": ["Robin • Summeretto"], "title": "4.8 phase 1", "start": "2026-12-23T03:00Z", "startDayOnly": true, "end": "2027-01-13T11:59" },
+    { "id": "sr48c", "game": "Honkai: Star Rail", "names": ["Ellen", "Astra Yao"], "title": "4.8 ZZZ collab", "start": "2026-12-23T03:00Z", "startDayOnly": true, "end": "2027-01-31T19:59Z", "note": "One source gives an end date of Feb 3" },
+    { "id": "sr48b", "game": "Honkai: Star Rail", "names": ["Aventurine • Waveflair"], "title": "4.8 phase 2", "start": "2027-01-13T12:00", "end": "2027-01-31T19:59Z", "endDayOnly": true, "note": "Sources give end dates of Feb 1 or Feb 2" },
 
     { "id": "zz34a", "game": "Zenless Zone Zero", "names": ["Sunbringer", "Robin"], "title": "3.4 phase 1", "start": "2026-12-02T03:00Z", "startDayOnly": true, "end": "2027-01-12T14:59" },
-    { "id": "zz34b", "game": "Zenless Zone Zero", "names": ["Kafka"], "title": "3.4 phase 2", "start": "2027-01-01T12:00", "startDayOnly": true, "end": "2027-01-21T14:59", "endDayOnly": true, "note": "One source ends this on Jan 12" },
-    { "id": "zz34c", "game": "Zenless Zone Zero", "names": ["Alice Thymefield"], "title": "3.4 phase 2 rerun", "start": "2027-01-01T12:00", "startDayOnly": true, "end": "2027-01-12T14:59", "endDayOnly": true, "note": "Sources disagree on this rerun" },
+    { "id": "zz34b", "game": "Zenless Zone Zero", "names": ["Kafka"], "title": "3.4 phase 2", "start": "2027-01-01T12:00", "end": "2027-01-21T14:59" },
+    { "id": "zz34c", "game": "Zenless Zone Zero", "names": ["Alice Thymefield"], "title": "3.4 phase 2 rerun", "start": "2027-01-01T12:00", "end": "2027-01-12T14:59" },
 
     { "id": "ww40a", "game": "Wuthering Waves", "names": ["Anna", "Aemeath", "Mornye"], "title": "4.0 phase 1", "start": "2026-12-22T03:00Z", "end": "2027-01-14T09:59" },
     { "id": "ww40c", "game": "Wuthering Waves", "names": ["Lucy", "Rebecca"], "title": "4.0 Cyberpunk collab", "start": "2026-12-22T03:00Z", "end": "2027-02-01T11:59" },
-    { "id": "ww40b", "game": "Wuthering Waves", "names": ["Lucielle", "Qingxiao", "Denia"], "title": "4.0 phase 2", "start": "2027-01-14T10:00", "end": "2027-02-01T11:59", "note": "Only Lucielle is confirmed by more than one source" },
+    { "id": "ww40b", "game": "Wuthering Waves", "names": ["Lucielle", "Qingxiao", "Denia"], "title": "4.0 phase 2", "start": "2027-01-14T10:00", "end": "2027-02-01T11:59" },
 
     { "id": "gf1210a", "game": "Girls' Frontline 2", "names": ["Asteria"], "title": "With Sharkry, Nagant", "start": "2026-12-10T12:00Z", "startDayOnly": true, "end": "2026-12-30T22:59Z" },
     { "id": "gf1210b", "game": "Girls' Frontline 2", "names": ["Lainie", "Soppo"], "title": "Reruns", "start": "2026-12-10T12:00Z", "startDayOnly": true, "end": "2026-12-30T22:59Z", "note": "From one source" },
