@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "games": [
     { "name": "Genshin Impact", "color": "#4CC3B0", "currency": "Primogems", "cost": 160, "pity": 90, "rank": "★★★★★" },
     { "name": "Honkai: Star Rail", "color": "#9A84F5", "currency": "Stellar Jade", "cost": 160, "pity": 90, "rank": "★★★★★" },
@@ -20,6 +20,8 @@
     { "id": "zz34a", "game": "Zenless Zone Zero", "names": ["Sunbringer", "Robin"], "title": "3.4 phase 1", "start": "2026-12-02T03:00Z", "startDayOnly": true, "end": "2027-01-12T14:59" },
     { "id": "zz34b", "game": "Zenless Zone Zero", "names": ["Kafka"], "title": "3.4 phase 2", "start": "2027-01-01T12:00", "end": "2027-01-21T14:59" },
     { "id": "zz34c", "game": "Zenless Zone Zero", "names": ["Alice Thymefield"], "title": "3.4 phase 2 rerun", "start": "2027-01-01T12:00", "end": "2027-01-12T14:59" },
+    { "id": "zz35a", "game": "Zenless Zone Zero", "names": ["Cecilia", "Vivian"], "title": "3.5 phase 1", "start": "2027-01-13T03:00Z", "startDayOnly": true, "end": "2027-02-03T11:59", "endDayOnly": true },
+    { "id": "zz35b", "game": "Zenless Zone Zero", "names": ["Hugie", "Remielle"], "title": "3.5 phase 2", "start": "2027-02-03T12:00", "startDayOnly": true, "end": "2027-02-23T14:59", "endDayOnly": true },
 
     { "id": "ww40a", "game": "Wuthering Waves", "names": ["Anna", "Aemeath", "Mornye"], "title": "4.0 phase 1", "start": "2026-12-22T03:00Z", "end": "2027-01-14T09:59" },
     { "id": "ww40c", "game": "Wuthering Waves", "names": ["Lucy", "Rebecca"], "title": "4.0 Cyberpunk collab", "start": "2026-12-22T03:00Z", "end": "2027-02-01T11:59" },
@@ -27,7 +29,7 @@
 
     { "id": "gf1210a", "game": "Girls' Frontline 2", "names": ["Asteria"], "title": "With Sharkry, Nagant", "start": "2026-12-10T12:00Z", "startDayOnly": true, "end": "2026-12-30T22:59Z" },
     { "id": "gf1210b", "game": "Girls' Frontline 2", "names": ["Lainie", "Soppo"], "title": "Reruns", "start": "2026-12-10T12:00Z", "startDayOnly": true, "end": "2026-12-30T22:59Z", "note": "From one source" },
-    { "id": "gf1231", "game": "Girls' Frontline 2", "names": ["Cecilia", "Mityl", "Centaureissi"], "title": "Next banner", "start": "2026-12-31T12:00Z", "startDayOnly": true, "end": "2027-01-20T12:00Z", "endDayOnly": true, "note": "From one source" }
+    { "id": "gf1231", "game": "Girls' Frontline 2", "names": ["Cecilia", "Mityl", "Centaureissi"], "title": "Unbound Peacebringer", "start": "2026-12-31T12:00Z", "startDayOnly": true, "end": "2027-01-20T12:00Z", "endDayOnly": true }
   ],
 
   "art": [
@@ -56,6 +58,10 @@
     {"game": "Girls' Frontline 2", "name": "Centaureissi", "url": "https://gf2-us-cdn.sunborngame.com/prod/website/official_zf/pc/image/ilus-CENTAUREISSI_4922c6ec38.png", "x": 0.57, "y": 0.22, "view": 0.6},
     {"game": "Girls' Frontline 2", "name": "Lainie", "url": "https://raw.githubusercontent.com/xudako/gf2e-db/main/public/dolls/Avatar_Whole_LeneSSR.png", "x": 0.515, "y": 0.175, "view": 0.48},
     {"game": "Girls' Frontline 2", "name": "Soppo", "url": "https://raw.githubusercontent.com/xudako/gf2e-db/main/public/dolls/Avatar_Whole_SoppoSSR.png", "x": 0.53, "y": 0.175, "view": 0.48},
-    {"game": "Girls' Frontline 2", "name": "Cecilia", "url": "https://raw.githubusercontent.com/xudako/gf2e-db/main/public/dolls/Avatar_Bust_CeciliaSSR.png", "x": 0.5, "y": 0.43, "view": 1}
+    {"game": "Girls' Frontline 2", "name": "Cecilia", "url": "https://raw.githubusercontent.com/xudako/gf2e-db/main/public/dolls/Avatar_Bust_CeciliaSSR.png", "x": 0.5, "y": 0.43, "view": 1},
+    {"game": "Zenless Zone Zero", "name": "Cecilia", "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/45/Agent_Cecilia_Lorei_Portrait.png/revision/latest?format=original", "x": 0.69, "y": 0.14, "view": 0.5},
+    {"game": "Zenless Zone Zero", "name": "Vivian", "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/f/f5/Agent_Vivian_Banshee_Portrait.png/revision/latest?format=original", "x": 0.63, "y": 0.27, "view": 0.5},
+    {"game": "Zenless Zone Zero", "name": "Hugie", "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/34/Agent_Hugie_Hermond_Portrait.png/revision/latest?format=original", "x": 0.47, "y": 0.13, "view": 0.6},
+    {"game": "Zenless Zone Zero", "name": "Remielle", "url": "https://static.wikia.nocookie.net/zenless-zone-zero/images/b/b1/Agent_Remielle_Dan_Portrait.png/revision/latest?format=original", "x": 0.505, "y": 0.1, "view": 0.55}
   ]
 }
